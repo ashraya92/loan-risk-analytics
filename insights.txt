@@ -1,0 +1,10 @@
+Loan Risk Insights
+
+Total applications analyzed: 614
+Approval rate: 68.7%
+
+Key findings:
+- Applicants with good credit history receive most approvals.
+- Urban and semi-urban areas show higher loan approval counts.
+- Higher income applicants request larger loan amounts.
+- Graduate applicants dominate approved loan population.
